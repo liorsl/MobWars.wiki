@@ -1,6 +1,7 @@
 This page will introduce you to the commands on the plugin MobWars by ShayGFI & NacOJerk.
 
 **Players Command**
+
 Command | Syntax | Permission | Description |
 | ----- | ------- | ---------- | ----------- |
 | mobwars | join <arena> | mobwars.join | Join an arena |
@@ -8,12 +9,14 @@ Command | Syntax | Permission | Description |
 | mobwars| leave | mobwars.leave | Leave your current arena |
 
 **Moderator Commands**
+
 Command | Syntax | Permission | Description |
 | ----- | ------- | ---------- | ----------- |
 | mobwars | forcestart <arena> | mobwars.forcestart | Force start an arena (No need to wait for players to join) |
 | mobwars | reload | mobwars.reload | Reload the configuration files of the plugin |
 
 **Arena Editor Commands**
+
 Command | Syntax | Permission | Description |
 | ----- | ------- | ---------- | ----------- |
 | mobwarsarenas | createarena <name> | mobwarsarena.create | Create an arena |

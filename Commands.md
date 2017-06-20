@@ -21,7 +21,7 @@ Command | Syntax | Permission | Description |
 | mobwarsarenas | addspawn <arena> | mobwarsarena.addspawn | Add spawn point for the arena |
 | mobwarsarenas | addsign <arena> | mobwarsarena.addsign | Add a join sign for an arena |
 | mobwarsarenas | addchest <arena> | mobwarsarena.addchest | Add a chest to an arena |
-| mobwarsarenas | additem <material:amount> <arena> | mobwarsarenas.additem | Add item the the arena's item list for the chests |
+| mobwarsarenas | additem <material:amount> <arena> | mobwarsarenas.additem | Add item the the arena's item list for the |
 | mobwarsarenas | setmainlobby | mobwarsarena.setmainlobby | Set your main lobby spawn |
 | mobwarsarenas | removearena <arena> | mobwarsarenas.removearena | Remove an arena.
 
